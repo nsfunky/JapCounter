@@ -1,0 +1,20 @@
+.app-footer {
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 20px 16px;
+  text-align: center;
+  margin-top: auto;
+}
+
+.app-footer p {
+  font-size: 12px;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.footer-heart {
+  display: inline-block;
+  vertical-align: middle;
+}
